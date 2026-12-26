@@ -43,7 +43,7 @@
 - **[Adapt](https://github.com/AdaptChat)**: A versatile chat platform that prioritizes performance, privacy, and ergonomics.
 - **[ril](https://github.com/jay3332/ril)**: A high-level Rust crate for easy image processing.
 - **[FlashTeX](https://github.com/flash-tex/flashtex)**: A rewrite of the (La)TeX engine in Rust.
-- **[Terbium](https://github.com/terbium-lang/terbium)**: A performant and elegant programming language made with Rust.
+- **[mosaic](https://github.com/jay3332/mosaic)**: Modern language for creating performant platform-agnostic GUIs, written in Rust.
 
 ### Advent of Code 🎄
 
@@ -52,6 +52,7 @@ Advent of Code solutions:
 
 ### Unprioritized, but still maintained or worth looking at:
 
+- **[Terbium](https://github.com/terbium-lang/terbium)**: A performant and elegant programming language made with Rust.
 - **[Turbine](https://github.com/jay3332/Turbine)**: A modern, flexible, and open source twist to classic pastebin sites.
 - **[tmt](https://github.com/jay3332/tmt)**: Cross-platform monitoring and management tool for your system's thermals.
 - **[pilmoji](https://github.com/jay3332/pilmoji)**: A fast and reliable emoji renderer for PIL.
