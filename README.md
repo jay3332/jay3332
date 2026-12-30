@@ -19,25 +19,6 @@
 	<img src="https://skillicons.dev/icons?i=rust,python,ts,cpp,c,kotlin,postgres,redis,rabbitmq,tauri,wasm,astro,solidjs,react,nextjs,tailwind,docker,cloudflare,latex,matlab,opencv,arduino&perline=11" />
 </div>
 
-## Stack
-
-### Languages
-- Rust
-- Python
-- TypeScript/JavaScript
-- Kotlin/JVM
-- C/C++
-
-### Data Management
-- PostgreSQL
-- Redis
-- RabbitMQ
-
-### Web Development
-- Frameworks: Vanilla, Solid, React, Astro
-- CSS Frameworks: CSS, Sass, Tailwind
-- Native: Tauri, WebAssembly
-
 ## Currently working on:
 
 - **[Adapt](https://github.com/AdaptChat)**: A versatile chat platform that prioritizes performance, privacy, and ergonomics.
@@ -48,7 +29,7 @@
 ### Advent of Code 🎄
 
 Advent of Code solutions:
-[**2025**](https://github.com/jay3332/aoc-2025) | [2024](https://github.com/jay3332/aoc-2024) | [2023](https://github.com/jay3332/aoc-2023) | [2022](https://github.com/jay3332/aoc-2022)
+[**2026**](https://github.com/jay3332/aoc-2026) | [2025](https://github.com/jay3332/aoc-2025) | [2024](https://github.com/jay3332/aoc-2024) | [2023](https://github.com/jay3332/aoc-2023) | [2022](https://github.com/jay3332/aoc-2022)
 
 ### Unprioritized, but still maintained or worth looking at:
 
