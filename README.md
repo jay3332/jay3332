@@ -15,7 +15,7 @@
 		</a>
 	</div>
 	<br>
-	<p align='center'>Interested in full-stack and embedded software development</p>
+	<p align='center'>Interested in compilers, robotics, and embedded software development</p>
 	<img src="https://skillicons.dev/icons?i=rust,python,ts,cpp,c,kotlin,postgres,redis,rabbitmq,tauri,wasm,astro,solidjs,react,nextjs,tailwind,docker,cloudflare,latex,matlab,opencv,arduino&perline=11" />
 </div>
 
